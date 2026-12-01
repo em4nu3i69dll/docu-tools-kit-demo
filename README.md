@@ -216,7 +216,7 @@ Este proyecto esta libre para que lo utilicen de la forma que mas les guste, son
 
 ## 👤 Autor
 
-**Emanuel Duarte**
+**Emanuel Nazareno Duarte (EM4NU3L69dll)**
 
 - 🌐 Website: [em4nu3l69dll.dev](https://em4nu3l69dll.dev)
 - 💼 GitHub: [@em4nu3i69dll](https://github.com/em4nu3i69dll)
@@ -236,3 +236,7 @@ Ejecutá `npm test` para las comprobaciones de exportación y política de conte
 ### Dependencia pendiente
 
 `npm audit` mantiene dos alertas altas asociadas a la misma dependencia Zod que utiliza el motor de eliminación de fondos. El proveedor todavía requiere Zod 3 y también incluye código de esa versión dentro de su distribución. Cambiar solo la versión transitiva no corrige ese código incorporado. No se fuerza una versión mayor incompatible ni se oculta la alerta. El seguimiento corresponde a [GHSA-mrhx-c7xc-m3w5](https://github.com/advisories/GHSA-mrhx-c7xc-m3w5).
+
+## Autoría y derechos
+
+Desarrollo propio de **Emanuel Nazareno Duarte (EM4NU3L69dll)**. Se conserva la licencia y los permisos de uso ya publicados. [Alcance y condiciones](AUTORIA.md).
